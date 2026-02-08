@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Voces Geniales IA",
+  "description": "Aplicación de texto a voz (TTS) impulsada por Gemini 2.5, con múltiples voces, estilos y acentos en español.",
+  "requestFramePermissions": []
+}
